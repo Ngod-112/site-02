@@ -30,27 +30,55 @@
     </header>
 
     
-    <section class="hero" id="home">
-        <div class="container hero-content">
+<section class="hero" id="home">
+    <div class="container hero-layout">
 
-            <div class="hero-text">
-                <p class="subtitle">ВМЕСТЕ МЫ МОЖЕМ БОЛЬШЕ</p>
+        <div class="hero-gallery">
+            <input type="radio" name="gallery" id="photo1" checked>
+            <input type="radio" name="gallery" id="photo2">
+            <input type="radio" name="gallery" id="photo3">
+            <input type="radio" name="gallery" id="photo4">
 
-                <h1>Твоя доброта<br>меняет жизни</h1>
-
-                <p class="hero-description">
-                    Мы помогаем людям, которые оказались в трудной
-                    жизненной ситуации. Даже небольшой вклад может
-                    стать началом больших перемен.
-                </p>
-
-                <a href="#help" class="main-button">Стать частью добра</a>
+            <div class="gallery-images">
+                <div class="gallery-slide slide1">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD_1PVfHSFqMBagGqKN6lFoiiK9LBqg8Sq0FkaZHHW4wEcr0Qs9_o60Bk&s=10" alt="Помощь детям">
+                </div>
+                <div class="gallery-slide slide2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbRwgJVhHONTFTaYefKW8ci0z1mG-RvB0f7NXE2M0kfzyieV9MMLjcyhI&s=10" alt="Помощь людям">
+                </div>
+                <div class="gallery-slide slide3">
+                    <img src="https://www.danilovcy.ru/wp-content/uploads/2022/06/fnkc.jpg" alt="Поддержка семей">
+                </div>
+                <div class="gallery-slide slide4">
+                    <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=900" alt="Волонтёры">
+                </div>
             </div>
 
+            <div class="gallery-controls">
+                <div class="gallery-dots">
+                    <label for="photo1"></label>
+                    <label for="photo2"></label>
+                    <label for="photo3"></label>
+                    <label for="photo4"></label>
+                </div>
+            </div>
         </div>
-    </section>
 
-    
+        <div class="hero-text">
+            <p class="subtitle">ВМЕСТЕ МЫ МОЖЕМ БОЛЬШЕ</p>
+
+            <h1>Твоя доброта<br>меняет жизни</h1>
+
+            <p class="hero-description">
+                Мы помогаем людям, которые оказались в трудной жизненной ситуации.
+                Даже небольшой вклад может стать началом больших перемен.
+            </p>
+
+            <a href="index.html#projects" class="main-button">Стать частью добра</a>
+        </div>
+
+    </div>
+</section>
 
 <section class="about section" id="about">
     <div class="container">
@@ -113,7 +141,7 @@
                     <h3>Помощь детям</h3>
 
                     <p>
-                        Помощь тяжело больным детям.
+                        Помощь тяжело больным детям. Дарим ребятам шанс на выздоровление.
                     </p>
 
                     <a href="donatKIDS.html" class="project-button">
