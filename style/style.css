@@ -1,5 +1,3 @@
-/* Общие настройки */
-
 * {
     margin: 0;
     padding: 0;
@@ -26,7 +24,7 @@ body {
     padding: 85px 0;
 }
 
-/* Шапка сайта */
+
 
 header {
     background-color: white;
@@ -73,7 +71,7 @@ nav a:hover {
     text-decoration: none;
 }
 
-/* Главный экран */
+
 
 .hero {
     background: linear-gradient(110deg, #fff1eb, #ffe0d5);
@@ -128,7 +126,7 @@ nav a:hover {
     background-color: #ca5441;
 }
 
-/* Заголовки секций */
+
 
 h2 {
     font-size: 35px;
@@ -144,7 +142,7 @@ h2 {
     margin-bottom: 40px;
 }
 
-/* О нас */
+
 
 .about {
     text-align: center;
@@ -177,21 +175,21 @@ h2 {
     justify-content: center;
 }
 
-/* Фотография заботы */
+
 .care {
     background-image:
         linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
         url("https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=700");
 }
 
-/* Фотография единства */
+
 .unity {
     background-image:
         linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
         url("https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=700");
 }
 
-/* Фотография будущего */
+
 .future {
     background-image:
         linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
@@ -224,7 +222,7 @@ h2 {
     line-height: 1.6;
 }
 
-/* Проекты */
+
 
 .projects {
     background-color: #fafafa;
@@ -293,7 +291,7 @@ h2 {
     color: white;
 }
 
-/* Помощь */
+
 
 .help {
     background-color: #fff1eb;
@@ -310,7 +308,7 @@ h2 {
     margin-bottom: 30px;
 }
 
-/* Контакты */
+
 
 .contacts {
     text-align: center;
@@ -330,7 +328,7 @@ h2 {
     line-height: 2.2;
 }
 
-/* Подвал */
+
 
 footer {
     background-color: #292929;
@@ -353,7 +351,7 @@ footer p {
     font-size: 14px;
 }
 
-/* Адаптация для телефонов */
+
 
 @media (max-width: 850px) {
 
@@ -406,7 +404,7 @@ footer p {
 }
 
 
-/* Кнопки в карточках проектов */
+
 
 .project-button {
     display: inline-block;
@@ -426,7 +424,7 @@ footer p {
     background-color: #ca5441;
 }
 
-/* Карточки проектов */
+
 
 .project-card {
     transition: 0.3s;
@@ -437,9 +435,7 @@ footer p {
 }
 
 
-/* ==========================
-   СТРАНИЦА ПОЖЕРТВОВАНИЯ
-========================== */
+
 
 .donation-section {
     background-color: #fff8f5;
@@ -477,7 +473,7 @@ footer p {
     margin-bottom: 25px;
 }
 
-/* Выбор суммы */
+
 
 .amount-options {
     display: grid;
@@ -509,7 +505,7 @@ footer p {
     border-color: #e66c58;
 }
 
-/* Своя сумма */
+
 
 .custom-amount-label {
     display: block;
@@ -527,7 +523,7 @@ footer p {
     margin-bottom: 25px;
 }
 
-/* Кнопка */
+
 
 .donation-button {
     width: 100%;
@@ -562,9 +558,7 @@ footer p {
     text-decoration: underline;
 }
 
-/* ==========================
-   СТРАНИЦА КОМУ МЫ ПОМОГЛИ
-========================== */
+
 
 .helped-section {
     background-color: #fff8f5;
@@ -633,7 +627,7 @@ footer p {
     font-size: 13px;
 }
 
-/* Мобильная версия */
+
 
 @media (max-width: 600px) {
 
@@ -657,4 +651,322 @@ footer p {
         height: 220px;
     }
 
+}
+
+
+
+@media (max-width: 850px) {
+
+    .container {
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .about-cards,
+    .project-cards {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .donation-section {
+        padding: 60px 20px;
+    }
+
+    .donation-box {
+        padding: 30px;
+    }
+
+    .helped-cards {
+        gap: 20px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .container {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    header {
+        padding: 18px 0;
+    }
+
+    .header-content {
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 12px 18px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .header-button {
+        display: inline-block;
+        padding: 10px 16px;
+    }
+
+    .hero {
+        min-height: auto;
+    }
+
+    .hero-text {
+        padding: 60px 0;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .main-button,
+    .secondary-button {
+        padding: 14px 20px;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+
+    .section {
+        padding: 50px 0;
+    }
+
+    .about-cards,
+    .project-cards {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .card {
+        min-height: 220px;
+        padding: 28px 22px;
+    }
+
+    .project-image {
+        height: 200px;
+    }
+
+    .project-info {
+        padding: 20px;
+    }
+
+    .contact-info {
+        padding: 20px;
+        overflow-wrap: anywhere;
+    }
+
+    .footer-content {
+        gap: 12px;
+    }
+
+
+    .donation-section {
+        padding: 40px 15px;
+        min-height: auto;
+    }
+
+    .donation-container h1 {
+        font-size: 29px;
+    }
+
+    .donation-description {
+        font-size: 15px;
+    }
+
+    .donation-box {
+        padding: 20px 16px;
+    }
+
+    .donation-box h2 {
+        font-size: 20px;
+    }
+
+    .amount-options {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .amount span {
+        padding: 15px 5px;
+    }
+
+    .custom-amount {
+        font-size: 16px;
+        min-width: 0;
+    }
+
+    .donation-button {
+        padding: 16px 10px;
+        font-size: 16px;
+    }
+
+  
+
+    .helped-section {
+        padding: 50px 0;
+    }
+
+    .helped-heading {
+        margin-bottom: 30px;
+    }
+
+    .helped-cards {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .helped-card img {
+        height: 210px;
+    }
+
+    .helped-info {
+        padding: 20px;
+    }
+
+    .helped-info h3 {
+        font-size: 21px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    nav {
+        gap: 10px 14px;
+    }
+
+    .donation-box {
+        padding: 18px 12px;
+    }
+
+    .amount-options {
+        gap: 8px;
+    }
+}
+
+
+
+
+
+
+.hero-layout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+}
+
+.hero-gallery {
+    flex: 1;
+    max-width: 520px;
+    min-width: 0;
+}
+
+.hero-gallery input {
+    display: none;
+}
+
+.gallery-images {
+    position: relative;
+}
+
+.gallery-slide {
+    display: none;
+}
+
+.gallery-slide img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 14px;
+    display: block;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+#photo1:checked ~ .gallery-images .slide1,
+#photo2:checked ~ .gallery-images .slide2,
+#photo3:checked ~ .gallery-images .slide3,
+#photo4:checked ~ .gallery-images .slide4 {
+    display: block;
+}
+
+.gallery-controls {
+    display: flex;
+    justify-content: center;
+    margin-top: 18px;
+}
+
+.gallery-dots {
+    display: flex;
+    gap: 12px;
+}
+
+.gallery-dots label {
+    width: 11px;
+    height: 11px;
+    background-color: #e5b6aa;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+#photo1:checked ~ .gallery-controls label[for="photo1"],
+#photo2:checked ~ .gallery-controls label[for="photo2"],
+#photo3:checked ~ .gallery-controls label[for="photo3"],
+#photo4:checked ~ .gallery-controls label[for="photo4"] {
+    background-color: #e66c58;
+    transform: scale(1.3);
+}
+
+@media (max-width: 850px) {
+    .hero-layout {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 25px;
+    }
+
+    .hero-gallery {
+        max-width: 100%;
+    }
+
+    .gallery-slide img {
+        height: 320px;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-slide img {
+        height: 230px;
+    }
 }
